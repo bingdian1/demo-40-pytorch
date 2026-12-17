@@ -1,0 +1,25 @@
+# Python 环境和编辑器
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.idea/
+.codex/
+.aws/
+
+# 本地协作说明和环境检查
+/GEMINI.md
+/test.py
+
+# 本地数据集，保留 data 目录下的 Python 源码
+/data/training_img/
+/data/test_img/
+/data/*.csv
+/data/*.png
+
+# 训练结果与历史输出
+/runs/
+weight/
+*.pth
+/ploting/*.png
+/plotting/*.png
